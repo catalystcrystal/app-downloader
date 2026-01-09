@@ -1,16 +1,17 @@
 {
   "apk": [
     {
-      "name": "Cool Android App",
+      "name": "Flappy Bird",
       "version": "v1.2",
-      "file": "https://example.com/app.apk"
+      "file": "https://drive.google.com/uc?export=download&id=1rO6jYRgaZl957HXVuZH_NA6yCZpA3Zxk"
     }
   ],
   "exe": [
     {
       "name": "PC Tool",
       "version": "x64",
-      "file": "https://example.com/tool.exe"
+      "file": "https://www.example.com"
     }
   ]
 }
+

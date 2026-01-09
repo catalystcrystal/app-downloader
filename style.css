@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  color: white;
+  padding: 20px;
+
+  background: linear-gradient(
+    120deg,
+    #020617,
+    #1e293b,
+    #0f172a,
+    #020617
+  );
+  background-size: 400% 400%;
+  animation: gradientMove 5s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+section {
+  margin-bottom: 50px;
+}
+
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.app-card {
+  background: rgba(2, 6, 23, 0.8);
+  border-radius: 12px;
+  padding: 12px;
+  width: 60%;
+  margin: auto;
+  text-align: center;
+
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+.app-card:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(59,130,246,0.45);
+}
+
+.app-card h3 {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.app-card p {
+  font-size: 0.75rem;
+  opacity: 0.75;
+}
+
+.app-card a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+
+  background: #3b82f6;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.app-card a:hover {
+  background: #2563eb;
+}
+
+footer {
+  text-align: center;
+  opacity: 0.6;
+}

@@ -1,0 +1,16 @@
+{
+  "apk": [
+    {
+      "name": "Cool Android App",
+      "version": "v1.2",
+      "file": "https://example.com/app.apk"
+    }
+  ],
+  "exe": [
+    {
+      "name": "PC Tool",
+      "version": "x64",
+      "file": "https://example.com/tool.exe"
+    }
+  ]
+}
